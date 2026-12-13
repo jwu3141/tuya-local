@@ -49,8 +49,6 @@ entities:
         name: sensor
         unit: g
         class: measurement
-        mapping:
-          - scale: 10
   - entity: light
     translation_key: indicator
     category: config
